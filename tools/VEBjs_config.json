@@ -17,5 +17,12 @@
   },
   "controller":{
     "loopInterval": 50
+  },
+  "sessionLog":{
+    "enabled": false,
+    "broker": "wss://veb-log.digital-factory.io/mqtt",
+    "username": "veb-log",
+    "password": "",
+    "topic": "DF/log"
   }
 }
